@@ -1,2 +1,7 @@
-# adins-tool-hasher
-Text &amp; File Hasher (Web Crypto) (tool) — Managed by Adins CMS Studio
+# Text & File Hasher (Web Crypto)
+
+- Type: `tool`
+- Slug: `hasher`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
